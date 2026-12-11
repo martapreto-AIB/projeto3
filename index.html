@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Consegues entrar no curso que queres?</title>
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<h1>Consegues entrar no curso que queres?</h1>
+<script>
+
+let media = Number (prompt("Qual é a tua nota de candidatura? (0 a 20 valores)"));
+let provas = confirm("Fizeste as provas de ingresso");
+let fisica = confirm("Fizeste prova de aptidão física para Desporto?")
+
+if (media <0 || media > 20) {
+    document.write("Nota de candidatura inválida!");
+}
+else {
+    if (media >=9.5 && (provas == true)) {
+        document.write("Cumpres os requisitos gerais!<br><br>");
+    }
+
+else {
+	if (!provas) {
+    document.write("Não fizeste as provas de ingresso.<br><br>");
+	}
+	else {
+	document.write("Não cumpres os requisitos gerais.<br><br>");
+}
+}
+if (media >=17.83 && provas == true) {
+	document.write("<strong>Gestão - Universidade do Porto  (FEP):</strong><span class='verde'>Podes candidatar-te!</span><br>")
+}
+else {
+	document.write("<strong>Gestão - Universidade do Porto  (FEP):</strong><span class='vermelho'> Não tens nota suficente. Tenta candidatar-te a outro curso!</span><br>")
+}
+if (media >=10.65 && provas == true) {
+	document.write("<strong>Gestão - Politécnico de Portalegre:</strong><span class='verde'>Podes candidatar-te!</span><br>")
+}
+else {
+	document.write("<strong>Gestão - Politécnico de Portalegre:</strong><span class='vermelho'> Não tens nota suficente. Tenta candidatar-te a outro curso!</span><br>")
+}
+if (media >=16.30 && provas == true) {
+	document.write("<strong>Engenharia Informática - Universidade de Aveiro:</strong><span class='verde'>Podes candidatar-te!</span><br>")
+}
+else {
+	document.write("<strong>Engenharia Informática - Universidade de Aveiro:</strong><span class='vermelho'> Não tens nota suficente. Tenta candidatar-te a outro curso!</span><br>")
+}
+if (media >=11.05 && provas == true) {
+	document.write("<strong>Engenharia Informática - Universidade do Algarve:</strong><span class='verde'>Podes candidatar-te!</span><br>")
+}
+else {
+	document.write("<strong>Engenharia Informática - Universidade do Algarve:</strong><span class='vermelho'> Não tens nota suficente. Tenta candidatar-te a outro curso!</span><br>")
+}
+if (media >=18.67 && provas == true) {
+	document.write("<strong>Medicina - Universidade do Porto (FMUP):</strong><span class='verde'>Podes candidatar-te!</span><br>")
+}
+else {
+	document.write("<strong>Medicina - Universidade do Porto (FMUP):</strong><span class='vermelho'> Não tens nota suficente. Tenta candidatar-te a outro curso!</span><br>")
+}
+if (media >=17.82 && provas == true) {
+	document.write("<strong>Medicina - Universidade da Beira Interior:</strong><span class='verde'>Podes candidatar-te!</span><br>")
+}
+else {
+	document.write("<strong>Medicina - Universidade da Beira Interior:</strong><span class='vermelho'> Não tens nota suficente. Tenta candidatar-te a outro curso!</span><br>")
+}
+if (media >=17.15 && provas == true) {
+	document.write("<strong>Psicologia - Universidade do Porto:</strong><span class='verde'>Podes candidatar-te!</span><br>")
+}
+else {
+	document.write("<strong>Psicologia - Universidade do Porto:</strong><span class='vermelho'> Não tens nota suficente. Tenta candidatar-te a outro curso!</span><br>")
+}
+if (media >=15.10 && provas == true) {
+	document.write("<strong>Psicologia - Universidade dos Açores:</strong><span class='verde'>Podes candidatar-te!</span><br>")
+}
+else {
+	document.write("<strong>Psicologia - Universidade dos Açores:</strong><span class='vermelho'> Não tens nota suficente. Tenta candidatar-te a outro curso!</span><br>")
+}
+if (media >=17.35 && provas == true) {
+	document.write("<strong>Direito - Universidade do Minho:</strong><span class='verde'>Podes candidatar-te!</span><br>")
+}
+else {
+	document.write("<strong>Direito - Universidade do Minho:</strong><span class='vermelho'> Não tens nota suficente. Tenta candidatar-te a outro curso!</span><br>")
+}
+if (media >=15.30 && provas == true) {
+	document.write("<strong>Direito - Universidade de Lisboa:</strong><span class='verde'>Podes candidatar-te!</span><br>")
+}
+else {
+	document.write("<strong>Direto - Universidade de Lisboa:</strong><span class='vermelho'> Não tens nota suficente. Tenta candidatar-te a outro curso!</span><br>")
+}
+if (media >=14.38 && provas == true && fisica == true) {
+	document.write("<strong>Ciências do Desporto - Universidade do Porto:</strong><span class='verde'>Podes candidatar-te!</span><br>")
+}
+else {
+	document.write("<strong>Ciências do Desporto - Universidade do Porto:</strong><span class='vermelho'> Não tens nota suficente. Tenta candidatar-te a outro curso!</span><br>")
+}
+if (media >=12.60 && provas == true && fisica == true) {
+	document.write("<strong>Ciências do Desporto - Universidade da Beira Interior:</strong><span class='verde'>Podes candidatar-te!</span><br>")
+}
+else {
+	document.write("<strong>Ciências do Desporto - Universidade da Beira Interior:</strong><span class='vermelho'> Não tens nota suficente. Tenta candidatar-te a outro curso!</span><br>")
+}
+
+}
+</script>
+
+</body>
+
+</html>
