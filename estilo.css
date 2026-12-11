@@ -1,0 +1,25 @@
+body {
+    background-color: #eaf3fa;
+    font-family: Arial;
+    margin: 30px;
+}
+
+h1 {
+    color: darkblue;
+    text-align: center;
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+strong {
+    color: darkblue;
+}
+
+.verde {
+    color: #70A784;
+}
+
+.vermelho {
+    color: #C76D73;
+}
