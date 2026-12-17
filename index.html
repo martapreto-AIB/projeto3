@@ -9,14 +9,14 @@
 <script>
 
 let media = Number (prompt("Qual é a tua nota de candidatura? (0 a 20 valores)"));
-let provas = confirm("Fizeste as provas de ingresso");
+let provas = confirm("Fizeste as provas de ingresso?");
 let fisica = confirm("Fizeste prova de aptidão física para Desporto?")
 
 if (media <0 || media > 20) {
     document.write("Nota de candidatura inválida!");
 }
 else {
-    if (media >=9.5 && (provas == true)) {
+    if (media >=9.5 && media<=20 && provas == true) {
         document.write("Cumpres os requisitos gerais!<br><br>");
     }
 
@@ -28,7 +28,7 @@ else {
 	document.write("Não cumpres os requisitos gerais.<br><br>");
 }
 }
-if (media >=17.83 && provas == true) {
+if (media >=17.83 && provas === true) {
 	document.write("<strong>Gestão - Universidade do Porto  (FEP):</strong><span class='verde'>Podes candidatar-te!</span><br>")
 }
 else {
@@ -86,15 +86,15 @@ if (media >=15.30 && provas == true) {
 	document.write("<strong>Direito - Universidade de Lisboa:</strong><span class='verde'>Podes candidatar-te!</span><br>")
 }
 else {
-	document.write("<strong>Direto - Universidade de Lisboa:</strong><span class='vermelho'> Não tens nota suficente. Tenta candidatar-te a outro curso!</span><br>")
+	document.write("<strong>Direto - Universidade de Lis«boa:</strong><span class='vermelho'> Não tens nota suficente. Tenta candidatar-te a outro curso!</span><br>")
 }
-if (media >=14.38 && provas == true && fisica == true) {
+if (media >=14.38 && provas == true && fisica !== false) {
 	document.write("<strong>Ciências do Desporto - Universidade do Porto:</strong><span class='verde'>Podes candidatar-te!</span><br>")
 }
 else {
 	document.write("<strong>Ciências do Desporto - Universidade do Porto:</strong><span class='vermelho'> Não tens nota suficente. Tenta candidatar-te a outro curso!</span><br>")
 }
-if (media >=12.60 && provas == true && fisica == true) {
+if (media >=12.60 && provas == true && fisica != false) {
 	document.write("<strong>Ciências do Desporto - Universidade da Beira Interior:</strong><span class='verde'>Podes candidatar-te!</span><br>")
 }
 else {
